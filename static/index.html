@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Smart Daily Briefing & Life Planner Agent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Premium Neon Grid Background -->
+    <div class="neon-grid"></div>
+
+    <div class="app-container">
+        <!-- HEADER -->
+        <header class="app-header">
+            <div class="logo-area">
+                <span class="pulse-ring"></span>
+                <h1>DailyBrief<span class="accent-text">.AI</span></h1>
+                <span class="badge">Agent Active</span>
+            </div>
+            <div class="user-profile">
+                <span class="user-avatar">B</span>
+                <div class="user-details">
+                    <h3>Bhaskar</h3>
+                    <p>Principal AI Systems Engineer</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- MAIN LAYOUT -->
+        <main class="main-layout">
+            
+            <!-- LEFT PANEL: Dynamic Calendar Time-Blocker & Weather Advice -->
+            <section class="left-panel">
+                <!-- Weather Advice Card -->
+                <div class="glass-card weather-card" id="weather-card">
+                    <div class="card-header">
+                        <h2>🌧️ Dynamic Weather & Prep Advisory</h2>
+                        <span class="weather-temp" id="temp-val">--</span>
+                    </div>
+                    <div class="weather-content">
+                        <p class="condition" id="weather-cond">Loading daily weather...</p>
+                        <div class="alert-box" id="weather-advisory">
+                            No active warnings.
+                        </div>
+                        <div class="recommendations">
+                            <div class="rec-item">
+                                <span class="rec-icon">👔</span>
+                                <div>
+                                    <h4>Recommended Outfit</h4>
+                                    <p id="outfit-rec">Calculating...</p>
+                                </div>
+                            </div>
+                            <div class="rec-item">
+                                <span class="rec-icon">🚗</span>
+                                <div>
+                                    <h4>Commute Recommendation</h4>
+                                    <p id="commute-rec">Calculating...</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Calendar Time-Blocker -->
+                <div class="glass-card schedule-card">
+                    <div class="card-header">
+                        <h2>📅 Dynamic Time-Blocked Schedule</h2>
+                        <span class="date-badge" id="current-date">Today</span>
+                    </div>
+                    <div class="schedule-timeline" id="timeline-container">
+                        <!-- Dynamically populated timeline blocks -->
+                        <div class="loading-spinner">Loading timeline blocks...</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RIGHT PANEL: Email Categorizer, AI Summaries & Actions -->
+            <section class="right-panel">
+                <div class="glass-card emails-card">
+                    <div class="card-header">
+                        <h2>📩 Smart Email Digest & Draft Generator</h2>
+                        <span class="inbox-count" id="email-count">0 Unread</span>
+                    </div>
+                    <div class="emails-list" id="emails-container">
+                        <!-- Dynamically populated email blocks -->
+                        <div class="loading-spinner">Analyzing email inbox...</div>
+                    </div>
+                </div>
+
+                <!-- Agent Telemetry -->
+                <div class="glass-card telemetry-card">
+                    <div class="card-header">
+                        <h2>⚙️ Agent Telemetry & Decision Log</h2>
+                    </div>
+                    <div class="telemetry-grid">
+                        <div class="tel-item">
+                            <span class="tel-label">Decision Model</span>
+                            <span class="tel-val" id="model-name">--</span>
+                        </div>
+                        <div class="tel-item">
+                            <span class="tel-label">Execution Loop</span>
+                            <span class="tel-val" id="loop-status">--</span>
+                        </div>
+                        <div class="tel-item">
+                            <span class="tel-label">Active Database</span>
+                            <span class="tel-val">Local SQLite3</span>
+                        </div>
+                        <div class="tel-item">
+                            <span class="tel-label">Organization</span>
+                            <span class="tel-val">ABC Company</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast-notification" id="toast">
+        Response draft sent successfully!
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
